@@ -1,0 +1,9 @@
+{
+  "name": "Test Creditcard Autofill",
+  "description": "Autofiller for testing QA sites",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "popup.hrml.html"
+  }
+}
